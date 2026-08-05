@@ -1,5 +1,6 @@
 import pytest
-from notifications.dispatch import validate, Message
+
+from notifications.dispatch import Message, validate
 
 
 def test_valid_email():
