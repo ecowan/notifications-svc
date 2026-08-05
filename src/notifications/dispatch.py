@@ -12,5 +12,5 @@ VALID_CHANNELS = {"email", "sms", "push"}
 
 def validate(msg: Message) -> bool:
     if msg.channel not in VALID_CHANNELS:
-        raise ValueError("unsupported channel: %s" % msg.channel)
+        raise ValueError(f"unsupported channel: {msg.channel}")
     return bool(msg.to) and bool(msg.body)
